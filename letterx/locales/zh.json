@@ -55,5 +55,13 @@
   "No matching letters.": "没有匹配的字母。",
   "Select a letter.": "请选择一个字母。",
   "System-wide input is currently available on Windows only.": "目前仅 Windows 支持全局输入。",
-  "System-wide input could not be started.": "无法启动全局输入。"
+  "System-wide input could not be started.": "无法启动全局输入。",
+  "Help": "帮助",
+  "About LetterX": "关于 LetterX",
+  "Author": "作者",
+  "Donate via PayPal": "通过 PayPal 捐赠",
+  "Copy PayPal address": "复制 PayPal 地址",
+  "Open GitHub": "打开 GitHub",
+  "Close": "关闭",
+  "Opens PayPal in your browser. You choose the amount.": "在浏览器中打开 PayPal。金额由你决定。"
 }

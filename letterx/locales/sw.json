@@ -55,5 +55,13 @@
   "No matching letters.": "Hakuna herufi zinazolingana.",
   "Select a letter.": "Chagua herufi.",
   "System-wide input is currently available on Windows only.": "Ingizo katika mfumo mzima linapatikana kwenye Windows pekee kwa sasa.",
-  "System-wide input could not be started.": "Imeshindwa kuanza ingizo katika mfumo mzima."
+  "System-wide input could not be started.": "Imeshindwa kuanza ingizo katika mfumo mzima.",
+  "Help": "Msaada",
+  "About LetterX": "Kuhusu LetterX",
+  "Author": "Mtengenezaji",
+  "Donate via PayPal": "Changia kupitia PayPal",
+  "Copy PayPal address": "Nakili anwani ya PayPal",
+  "Open GitHub": "Fungua GitHub",
+  "Close": "Funga",
+  "Opens PayPal in your browser. You choose the amount.": "Hufungua PayPal kwenye kivinjari. Unachagua kiasi."
 }

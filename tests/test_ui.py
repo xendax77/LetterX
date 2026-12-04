@@ -95,6 +95,25 @@ class UiTests(unittest.TestCase):
         self.assertEqual(self.window.update_status.text(), 'No published release yet.')
         self.assertFalse(self.window.download_button.isEnabled())
 
+    def test_about_donation_uses_requested_recipient_and_no_fixed_amount(self):
+        from urllib.parse import urlparse, parse_qs
+        from letterx.about import AboutDialog, AUTHOR, PAYPAL_EMAIL
+        self.window.language_combo.setCurrentIndex(self.window.language_combo.findData('de'))
+        self.assertEqual(self.window.about_action.text(), 'Über LetterX')
+        self.assertEqual(self.window.menuBar().actions()[0].text(), 'Hilfe')
+        with patch('letterx.about.QDesktopServices.openUrl', return_value=True) as open_url:
+            dialog = AboutDialog(self.window)
+            self.assertEqual(dialog.author.text(), AUTHOR)
+            open_url.assert_not_called()
+            dialog.donate_button.click()
+            parsed = urlparse(open_url.call_args.args[0].toString())
+            self.assertEqual((parsed.scheme, parsed.hostname), ('https', 'www.paypal.com'))
+            query = parse_qs(parsed.query)
+            self.assertEqual(query['business'], [PAYPAL_EMAIL])
+            self.assertEqual(query['cmd'], ['_donations'])
+            self.assertNotIn('amount', query)
+            dialog.close()
+
     def test_picker_profile_search_and_extended_letters(self):
         picker = CharacterPicker('абя', 'я', self.window)
         self.assertEqual(picker.letters.count(), 3)

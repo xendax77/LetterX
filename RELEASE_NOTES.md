@@ -1,4 +1,11 @@
-LetterX 0.2.0 adds interface languages and GitHub release updates.
+LetterX 0.2.1 adds an About dialog in the Help menu and tray menu.
+
+- Author: Alexander Töpfer.
+- Optional PayPal donation link for xendax@web.de; opens the browser with no fixed amount.
+- Copyable PayPal address and GitHub project link.
+- About UI translated into all 20 interface languages.
+
+Included from 0.2.0:
 
 - English by default; 20 selectable interface languages with instant switching.
 - Right-to-left interface layout for Arabic, Egyptian Arabic and Urdu.

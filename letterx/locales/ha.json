@@ -55,5 +55,13 @@
   "No matching letters.": "Babu haruffan da suka dace.",
   "Select a letter.": "Zaɓi harafi.",
   "System-wide input is currently available on Windows only.": "Shigarwa a duk tsarin yana samuwa a Windows kawai yanzu.",
-  "System-wide input could not be started.": "An kasa fara shigarwa a duk tsarin."
+  "System-wide input could not be started.": "An kasa fara shigarwa a duk tsarin.",
+  "Help": "Taimako",
+  "About LetterX": "Game da LetterX",
+  "Author": "Mawallafi",
+  "Donate via PayPal": "Ba da gudummawa ta PayPal",
+  "Copy PayPal address": "Kwafi adireshin PayPal",
+  "Open GitHub": "Buɗe GitHub",
+  "Close": "Rufe",
+  "Opens PayPal in your browser. You choose the amount.": "Yana buɗe PayPal a burauza. Kai ne za ka zaɓi adadin."
 }

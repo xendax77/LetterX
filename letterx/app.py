@@ -12,6 +12,7 @@ from PySide6.QtWidgets import (QApplication, QCheckBox, QComboBox, QFileDialog, 
 
 from .config import Store, atomic_json, validate_profile
 from .character_picker import CharacterPicker
+from .about import AboutDialog
 from . import __version__
 from .i18n import LANGUAGES, set_language, translate_tree, text, tr
 from . import updater
@@ -104,6 +105,10 @@ class Window(QMainWindow):
             QTimer.singleShot(0, lambda: self.show_error('\n'.join(warnings)))
 
     def _build_ui(self):
+        help_menu = self.menuBar().addMenu('Help')
+        self.about_action = QAction('About LetterX', self)
+        self.about_action.triggered.connect(self.show_about)
+        help_menu.addAction(self.about_action)
         root = QWidget()
         layout = QVBoxLayout(root)
         layout.setContentsMargins(28, 24, 28, 24)
@@ -239,6 +244,7 @@ class Window(QMainWindow):
         menu.addAction(self.tray_toggle)
         show = menu.addAction('Open LetterX')
         show.triggered.connect(self.reveal)
+        menu.addAction(self.about_action)
         menu.addSeparator()
         quit_action = menu.addAction('Quit')
         quit_action.triggered.connect(self.quit)
@@ -481,6 +487,9 @@ class Window(QMainWindow):
         self.showNormal()
         self.raise_()
         self.activateWindow()
+
+    def show_about(self):
+        AboutDialog(self).exec()
 
     def closeEvent(self, event):
         if not self.quitting and self.tray.isVisible() and QSystemTrayIcon.isSystemTrayAvailable():

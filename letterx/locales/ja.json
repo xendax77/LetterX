@@ -55,5 +55,13 @@
   "No matching letters.": "一致する文字がありません。",
   "Select a letter.": "文字を選択してください。",
   "System-wide input is currently available on Windows only.": "システム全体の入力は現在 Windows のみ対応しています。",
-  "System-wide input could not be started.": "システム全体の入力を開始できませんでした。"
+  "System-wide input could not be started.": "システム全体の入力を開始できませんでした。",
+  "Help": "ヘルプ",
+  "About LetterX": "LetterX について",
+  "Author": "作者",
+  "Donate via PayPal": "PayPal で寄付",
+  "Copy PayPal address": "PayPal アドレスをコピー",
+  "Open GitHub": "GitHub を開く",
+  "Close": "閉じる",
+  "Opens PayPal in your browser. You choose the amount.": "ブラウザーで PayPal を開きます。金額は自由に選べます。"
 }

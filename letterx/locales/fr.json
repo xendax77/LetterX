@@ -55,5 +55,13 @@
   "No matching letters.": "Aucune lettre correspondante.",
   "Select a letter.": "Sélectionnez une lettre.",
   "System-wide input is currently available on Windows only.": "La saisie globale est actuellement disponible uniquement sous Windows.",
-  "System-wide input could not be started.": "Impossible de démarrer la saisie globale."
+  "System-wide input could not be started.": "Impossible de démarrer la saisie globale.",
+  "Help": "Aide",
+  "About LetterX": "À propos de LetterX",
+  "Author": "Auteur",
+  "Donate via PayPal": "Faire un don via PayPal",
+  "Copy PayPal address": "Copier l’adresse PayPal",
+  "Open GitHub": "Ouvrir GitHub",
+  "Close": "Fermer",
+  "Opens PayPal in your browser. You choose the amount.": "Ouvre PayPal dans le navigateur. Vous choisissez le montant."
 }

@@ -1,5 +1,5 @@
 ; Optional Windows installer, compile with Inno Setup 6 after tools/build.py.
-#define MyAppVersion "0.2.0"
+#define MyAppVersion "0.2.1"
 [Setup]
 AppId={{E1F7DCEB-A2CB-48AB-A6B6-2FCB397A30C7}
 AppName=LetterX

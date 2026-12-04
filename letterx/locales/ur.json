@@ -55,5 +55,13 @@
   "No matching letters.": "کوئی مماثل حرف نہیں۔",
   "Select a letter.": "ایک حرف منتخب کریں۔",
   "System-wide input is currently available on Windows only.": "پورے سسٹم میں ان پٹ فی الحال صرف Windows پر دستیاب ہے۔",
-  "System-wide input could not be started.": "پورے سسٹم میں ان پٹ شروع نہیں ہو سکا۔"
+  "System-wide input could not be started.": "پورے سسٹم میں ان پٹ شروع نہیں ہو سکا۔",
+  "Help": "مدد",
+  "About LetterX": "LetterX کے بارے میں",
+  "Author": "مصنف",
+  "Donate via PayPal": "PayPal کے ذریعے عطیہ دیں",
+  "Copy PayPal address": "PayPal پتہ کاپی کریں",
+  "Open GitHub": "GitHub کھولیں",
+  "Close": "بند کریں",
+  "Opens PayPal in your browser. You choose the amount.": "براؤزر میں PayPal کھولتا ہے۔ رقم آپ منتخب کرتے ہیں۔"
 }

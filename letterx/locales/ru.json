@@ -55,5 +55,13 @@
   "No matching letters.": "Подходящих букв нет.",
   "Select a letter.": "Выберите букву.",
   "System-wide input is currently available on Windows only.": "Ввод во всех приложениях пока доступен только в Windows.",
-  "System-wide input could not be started.": "Не удалось включить ввод во всех приложениях."
+  "System-wide input could not be started.": "Не удалось включить ввод во всех приложениях.",
+  "Help": "Помощь",
+  "About LetterX": "О LetterX",
+  "Author": "Автор",
+  "Donate via PayPal": "Поддержать через PayPal",
+  "Copy PayPal address": "Копировать адрес PayPal",
+  "Open GitHub": "Открыть GitHub",
+  "Close": "Закрыть",
+  "Opens PayPal in your browser. You choose the amount.": "Открывает PayPal в браузере. Вы выбираете сумму."
 }

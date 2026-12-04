@@ -55,5 +55,13 @@
   "No matching letters.": "মিল পাওয়া যায়নি।",
   "Select a letter.": "একটি অক্ষর বাছুন।",
   "System-wide input is currently available on Windows only.": "পুরো সিস্টেমে ইনপুট এখন শুধু Windows-এ পাওয়া যায়।",
-  "System-wide input could not be started.": "পুরো সিস্টেমে ইনপুট চালু করা যায়নি।"
+  "System-wide input could not be started.": "পুরো সিস্টেমে ইনপুট চালু করা যায়নি।",
+  "Help": "সহায়তা",
+  "About LetterX": "LetterX সম্পর্কে",
+  "Author": "লেখক",
+  "Donate via PayPal": "PayPal দিয়ে অনুদান দিন",
+  "Copy PayPal address": "PayPal ঠিকানা কপি করুন",
+  "Open GitHub": "GitHub খুলুন",
+  "Close": "বন্ধ করুন",
+  "Opens PayPal in your browser. You choose the amount.": "ব্রাউজারে PayPal খুলবে। পরিমাণ আপনি বেছে নেবেন।"
 }

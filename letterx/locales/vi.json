@@ -55,5 +55,13 @@
   "No matching letters.": "Không có chữ phù hợp.",
   "Select a letter.": "Chọn một chữ.",
   "System-wide input is currently available on Windows only.": "Nhập toàn hệ thống hiện chỉ có trên Windows.",
-  "System-wide input could not be started.": "Không thể bắt đầu nhập toàn hệ thống."
+  "System-wide input could not be started.": "Không thể bắt đầu nhập toàn hệ thống.",
+  "Help": "Trợ giúp",
+  "About LetterX": "Giới thiệu LetterX",
+  "Author": "Tác giả",
+  "Donate via PayPal": "Ủng hộ qua PayPal",
+  "Copy PayPal address": "Sao chép địa chỉ PayPal",
+  "Open GitHub": "Mở GitHub",
+  "Close": "Đóng",
+  "Opens PayPal in your browser. You choose the amount.": "Mở PayPal trong trình duyệt. Bạn chọn số tiền."
 }

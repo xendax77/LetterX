@@ -55,5 +55,13 @@
   "No matching letters.": "No matching letters.",
   "Select a letter.": "Select a letter.",
   "System-wide input is currently available on Windows only.": "System-wide input is currently available on Windows only.",
-  "System-wide input could not be started.": "System-wide input could not be started."
+  "System-wide input could not be started.": "System-wide input could not be started.",
+  "Help": "Help",
+  "About LetterX": "About LetterX",
+  "Author": "Author",
+  "Donate via PayPal": "Donate via PayPal",
+  "Copy PayPal address": "Copy PayPal address",
+  "Open GitHub": "Open GitHub",
+  "Close": "Close",
+  "Opens PayPal in your browser. You choose the amount.": "Opens PayPal in your browser. You choose the amount."
 }

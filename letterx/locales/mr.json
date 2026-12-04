@@ -55,5 +55,13 @@
   "No matching letters.": "जुळणारी अक्षरे नाहीत.",
   "Select a letter.": "एक अक्षर निवडा.",
   "System-wide input is currently available on Windows only.": "संपूर्ण सिस्टममध्ये इनपुट सध्या फक्त Windows वर उपलब्ध आहे.",
-  "System-wide input could not be started.": "संपूर्ण सिस्टममध्ये इनपुट सुरू करता आला नाही."
+  "System-wide input could not be started.": "संपूर्ण सिस्टममध्ये इनपुट सुरू करता आला नाही.",
+  "Help": "मदत",
+  "About LetterX": "LetterX बद्दल",
+  "Author": "लेखक",
+  "Donate via PayPal": "PayPal द्वारे देणगी द्या",
+  "Copy PayPal address": "PayPal पत्ता कॉपी करा",
+  "Open GitHub": "GitHub उघडा",
+  "Close": "बंद करा",
+  "Opens PayPal in your browser. You choose the amount.": "ब्राउझरमध्ये PayPal उघडते. रक्कम तुम्ही निवडता."
 }

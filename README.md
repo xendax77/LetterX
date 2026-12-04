@@ -40,6 +40,15 @@ Choose the interface language under **Settings → Interface language**. The lan
 
 Closing the window hides it in the tray when available. Choose **Quit** in the tray menu to exit completely. Without a tray, closing the window exits. Switching profiles pauses global input. Unsaved profile drafts survive profile switching but not app exit. A shortcut such as **Ctrl+Shift+F9** can avoid conflicts with operating-system modifier shortcuts.
 
+## About and support
+
+Open **Help → About LetterX** (also available from the tray menu) for the version,
+author **Alexander Töpfer**, license and project link. **Donate via PayPal** opens
+PayPal in your browser for `xendax@web.de`, with an amount chosen by the donor.
+You can also copy the PayPal address. Opening the About dialog does not contact
+PayPal or initiate a payment. The recipient address must be confirmed on the
+owner's PayPal account; payment processing is handled entirely by PayPal.
+
 ## Updates
 
 The **Updates** tab checks the latest public stable release of `xendax77/LetterX`. Checking at startup is optional and disabled by default. Checks send a normal HTTPS request to GitHub; profiles and typed text are never sent.
@@ -97,7 +106,7 @@ python -m venv .venv
 .venv\Scripts\python tools/build.py --release
 ```
 
-On macOS/Linux use `.venv/bin/python`. Build on each target operating system and architecture. Versioned Windows output is `dist/0.2.0/LetterX/LetterX.exe`; ZIP and checksum files are beside the directory. Test a packaged app with `--self-test`.
+On macOS/Linux use `.venv/bin/python`. Build on each target operating system and architecture. Versioned Windows output is `dist/0.2.1/LetterX/LetterX.exe`; ZIP and checksum files are beside the directory. Test a packaged app with `--self-test`.
 
 GitHub Actions tests and builds all three OS packages. A matching version tag triggers publication after all builds pass. Linux binaries depend on the build system ABI; they are not universal across all distributions. The optional Inno Setup template is `packaging/windows.iss`; compile it after a non-versioned build. Installer compilation, signing and macOS notarization are not yet part of CI.
 

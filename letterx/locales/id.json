@@ -55,5 +55,13 @@
   "No matching letters.": "Tidak ada huruf yang cocok.",
   "Select a letter.": "Pilih satu huruf.",
   "System-wide input is currently available on Windows only.": "Masukan seluruh sistem saat ini hanya tersedia di Windows.",
-  "System-wide input could not be started.": "Masukan seluruh sistem tidak dapat dimulai."
+  "System-wide input could not be started.": "Masukan seluruh sistem tidak dapat dimulai.",
+  "Help": "Bantuan",
+  "About LetterX": "Tentang LetterX",
+  "Author": "Pembuat",
+  "Donate via PayPal": "Donasi melalui PayPal",
+  "Copy PayPal address": "Salin alamat PayPal",
+  "Open GitHub": "Buka GitHub",
+  "Close": "Tutup",
+  "Opens PayPal in your browser. You choose the amount.": "Membuka PayPal di browser. Anda memilih jumlahnya."
 }

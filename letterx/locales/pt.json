@@ -55,5 +55,13 @@
   "No matching letters.": "Nenhuma letra correspondente.",
   "Select a letter.": "Selecione uma letra.",
   "System-wide input is currently available on Windows only.": "A entrada global está disponível apenas no Windows por enquanto.",
-  "System-wide input could not be started.": "Não foi possível iniciar a entrada global."
+  "System-wide input could not be started.": "Não foi possível iniciar a entrada global.",
+  "Help": "Ajuda",
+  "About LetterX": "Sobre o LetterX",
+  "Author": "Autor",
+  "Donate via PayPal": "Doar pelo PayPal",
+  "Copy PayPal address": "Copiar endereço do PayPal",
+  "Open GitHub": "Abrir GitHub",
+  "Close": "Fechar",
+  "Opens PayPal in your browser. You choose the amount.": "Abre o PayPal no navegador. Você escolhe o valor."
 }

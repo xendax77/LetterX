@@ -55,5 +55,13 @@
   "No matching letters.": "Keine passenden Buchstaben.",
   "Select a letter.": "Bitte einen Buchstaben auswählen.",
   "System-wide input is currently available on Windows only.": "Systemweite Eingabe ist derzeit nur unter Windows verfügbar.",
-  "System-wide input could not be started.": "Systemweite Eingabe konnte nicht gestartet werden."
+  "System-wide input could not be started.": "Systemweite Eingabe konnte nicht gestartet werden.",
+  "Help": "Hilfe",
+  "About LetterX": "Über LetterX",
+  "Author": "Autor",
+  "Donate via PayPal": "Über PayPal spenden",
+  "Copy PayPal address": "PayPal-Adresse kopieren",
+  "Open GitHub": "GitHub öffnen",
+  "Close": "Schließen",
+  "Opens PayPal in your browser. You choose the amount.": "Öffnet PayPal im Browser. Du bestimmst den Betrag."
 }

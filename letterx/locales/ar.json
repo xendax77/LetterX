@@ -55,5 +55,13 @@
   "No matching letters.": "لا توجد حروف مطابقة.",
   "Select a letter.": "اختر حرفًا.",
   "System-wide input is currently available on Windows only.": "الإدخال على مستوى النظام متاح حاليًا على Windows فقط.",
-  "System-wide input could not be started.": "تعذر بدء الإدخال على مستوى النظام."
+  "System-wide input could not be started.": "تعذر بدء الإدخال على مستوى النظام.",
+  "Help": "مساعدة",
+  "About LetterX": "حول LetterX",
+  "Author": "المؤلف",
+  "Donate via PayPal": "تبرع عبر PayPal",
+  "Copy PayPal address": "نسخ عنوان PayPal",
+  "Open GitHub": "فتح GitHub",
+  "Close": "إغلاق",
+  "Opens PayPal in your browser. You choose the amount.": "يفتح PayPal في متصفحك. أنت تختار المبلغ."
 }

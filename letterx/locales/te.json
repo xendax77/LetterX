@@ -55,5 +55,13 @@
   "No matching letters.": "సరిపోలే అక్షరాలు లేవు.",
   "Select a letter.": "ఒక అక్షరాన్ని ఎంచుకోండి.",
   "System-wide input is currently available on Windows only.": "సిస్టమ్ అంతటా ఇన్‌పుట్ ప్రస్తుతం Windowsలో మాత్రమే ఉంది.",
-  "System-wide input could not be started.": "సిస్టమ్ అంతటా ఇన్‌పుట్ ప్రారంభించలేకపోయింది."
+  "System-wide input could not be started.": "సిస్టమ్ అంతటా ఇన్‌పుట్ ప్రారంభించలేకపోయింది.",
+  "Help": "సహాయం",
+  "About LetterX": "LetterX గురించి",
+  "Author": "రచయిత",
+  "Donate via PayPal": "PayPal ద్వారా విరాళం ఇవ్వండి",
+  "Copy PayPal address": "PayPal చిరునామా కాపీ చేయి",
+  "Open GitHub": "GitHub తెరువు",
+  "Close": "మూసివేయి",
+  "Opens PayPal in your browser. You choose the amount.": "బ్రౌజర్‌లో PayPal తెరుస్తుంది. మొత్తాన్ని మీరే ఎంచుకుంటారు."
 }
