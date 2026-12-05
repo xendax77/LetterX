@@ -45,6 +45,11 @@ def main():
     architecture = {'amd64': 'x64', 'x86_64': 'x64', 'aarch64': 'arm64', 'arm64': 'arm64'}.get(machine, machine)
     archive = output / f'LetterX-{__version__}-{os_name}-{architecture}.zip'
     if sys.platform == 'darwin':
+        # Resources added after PyInstaller invalidate its initial bundle signature.
+        # Re-sign the completed test bundle ad hoc, then verify before archiving.
+        bundle = output / 'LetterX.app'
+        subprocess.run(['codesign', '--force', '--deep', '--sign', '-', str(bundle)], check=True)
+        subprocess.run(['codesign', '--verify', '--deep', '--strict', str(bundle)], check=True)
         subprocess.run(['ditto', '-c', '-k', '--keepParent', str(output / 'LetterX.app'), str(archive)], check=True)
     else:
         shutil.make_archive(str(archive.with_suffix('')), 'zip', output, 'LetterX')
