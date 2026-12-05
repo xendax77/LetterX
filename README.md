@@ -2,7 +2,9 @@
 
 Type Latin letters and get Cyrillic text. LetterX is an independent, open-source desktop transliteration utility built with Python and PySide6.
 
-[Downloads](https://github.com/xendax77/LetterX/releases) · [Contributing](CONTRIBUTING.md) · [Release notes](RELEASE_NOTES.md)
+[Website](https://xendax77.github.io/LetterX/) · [Downloads](https://github.com/xendax77/LetterX/releases) · [Contributing](CONTRIBUTING.md) · [Release notes](RELEASE_NOTES.md)
+
+The website lives in [`docs/`](docs/README.md) and is published with GitHub Pages from this repository. Application downloads remain attached to GitHub Releases.
 
 ## Features
 
